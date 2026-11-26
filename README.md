@@ -175,7 +175,7 @@ npm run preview
 
 Feel free to connect or reach out for collaborations, hackathons, or opportunities:
 
-- **Portfolio**: [aswin-portfolio](https://github.com/aswin-070807/Aswin-Portfolio)
+- **Portfolio**: [[aswin-portfolio](https://github.com/aswin-070807/Aswin-Portfolio)](https://aswin-portfolio-sage.vercel.app/)
 - **LinkedIn**: [linkedin.com/in/aswin-a-709091293](https://www.linkedin.com/in/aswin-a-709091293)
 - **GitHub**: [@aswin-070807](https://github.com/aswin-070807)
 - **LeetCode**: [leetcode.com/u/Aswin787](https://leetcode.com/u/Aswin787)
